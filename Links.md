@@ -1,5 +1,3 @@
-# links
-
 **Git:**
 
 [https://github.com/akupreychik/mentor_helper](https://github.com/akupreychik/mentor_helper)
