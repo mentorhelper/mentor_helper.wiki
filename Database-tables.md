@@ -160,3 +160,15 @@
 | telegram_firstname |  | varchar(255) | Anton |
 | telegram_secondname |  | varchar(255) | Kupreychik |
 | command | Комманда, которую прислал пользователя | varchar(255) | /start |
+
+
+# notification
+
+| Column name | Description | Type | Example |
+| --- | --- | --- | --- |
+| id - primary key | Уникальный идентификатор | bigint | 1 |
+| telegram_id - foreign_key | Кому напомнить  | integer | 2234927349 |
+| text | какое сообщение  | text | Привет! Ты классный |
+| time_to_send | время отправки сообщения  | timestampts | 2022-10-09 18:00:00 |
+
+
