@@ -2,7 +2,7 @@
 
 We put all our important keys and some data to env file.
 
-Ask @Anton Kupreychik or @Andrii L to get this file.
+Ask @ or @Andrii L to get this file.
 
 You need to download this file and add to current project
 
